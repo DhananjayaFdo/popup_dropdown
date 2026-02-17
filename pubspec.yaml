@@ -1,0 +1,29 @@
+name: popup_dropdown
+description: A highly customizable popup dropdown widget for Flutter with form validation, animated icon rotation, error states, and zero external dependencies.
+version: 1.0.0
+# TODO: Replace with your GitHub username before publishing
+# homepage: https://github.com/DhananjayaFdo/popup_dropdown
+# repository: https://github.com/DhananjayaFdo/popup_dropdown
+# issue_tracker: https://github.com/DhananjayaFdo/popup_dropdown/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+topics:
+  - dropdown
+  - popup
+  - picker
+  - form
+  - selection
+  - widget
+  - ui
